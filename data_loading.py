@@ -1,6 +1,5 @@
 import pandas as pd
 
-
 def load_data(file_path):
     """
     Load the used cars dataset from a CSV file.
